@@ -35,3 +35,5 @@ CLAUDE.md
 skills-lock.json
 .kilo
 .oil-ui
+.prisma-composer/
+.alchemy/
